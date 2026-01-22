@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35303.130
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ACM必做题", "ACM必做题\ACM必做题.vcxproj", "{E575FE38-2700-412B-88E2-8C4C6D474944}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E575FE38-2700-412B-88E2-8C4C6D474944}.Debug|x64.ActiveCfg = Debug|x64
+		{E575FE38-2700-412B-88E2-8C4C6D474944}.Debug|x64.Build.0 = Debug|x64
+		{E575FE38-2700-412B-88E2-8C4C6D474944}.Debug|x86.ActiveCfg = Debug|Win32
+		{E575FE38-2700-412B-88E2-8C4C6D474944}.Debug|x86.Build.0 = Debug|Win32
+		{E575FE38-2700-412B-88E2-8C4C6D474944}.Release|x64.ActiveCfg = Release|x64
+		{E575FE38-2700-412B-88E2-8C4C6D474944}.Release|x64.Build.0 = Release|x64
+		{E575FE38-2700-412B-88E2-8C4C6D474944}.Release|x86.ActiveCfg = Release|Win32
+		{E575FE38-2700-412B-88E2-8C4C6D474944}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {93A08110-F64B-4007-8063-5EE0988E195E}
+	EndGlobalSection
+EndGlobal
